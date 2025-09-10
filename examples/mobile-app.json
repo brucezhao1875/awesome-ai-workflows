@@ -1,0 +1,11 @@
+{
+  "project_name": "MobileTaskManager",
+  "reference_product": "Todoist",
+  "product_description": "一个跨平台的移动任务管理应用，支持离线同步和团队协作",
+  "product_type": "mobile application",
+  "target_users": "学生、职场人士、项目经理",
+  "project_goal": "开发一个简洁高效的任务管理工具，提高个人和团队生产力",
+  "tech_stack": "React Native, TypeScript, Firebase, Redux, AsyncStorage",
+  "created_date": "2024-01-01",
+  "initialized": true
+}

@@ -1,0 +1,29 @@
+{
+  "default_config": {
+    "project_name": "MyProject",
+    "reference_product": "ReferenceProduct",
+    "product_description": "产品描述",
+    "product_type": "web application",
+    "target_users": "目标用户群体",
+    "project_goal": "项目目标",
+    "tech_stack": "技术栈偏好"
+  },
+  "stages": {
+    "product_analysis": {
+      "file": "01_product_analysis.template.md",
+      "description": "产品分析阶段"
+    },
+    "technical_design": {
+      "file": "02_technical_design.template.md", 
+      "description": "技术设计阶段"
+    },
+    "implementation_plan": {
+      "file": "03_implementation_plan.template.md",
+      "description": "实现计划阶段"
+    },
+    "code_generation": {
+      "file": "04_code_generation.template.md",
+      "description": "代码生成阶段"
+    }
+  }
+}

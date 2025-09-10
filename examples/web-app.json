@@ -1,0 +1,11 @@
+{
+  "project_name": "MyWebApp",
+  "reference_product": "SimilarWebApp",
+  "product_description": "一个现代化的 Web 应用程序，提供用户友好的界面和强大的功能",
+  "product_type": "web application",
+  "target_users": "前端开发者、设计师、产品经理",
+  "project_goal": "创建一个高性能、可扩展的 Web 应用，展示现代前端技术",
+  "tech_stack": "React, TypeScript, Node.js, Express, MongoDB, Docker",
+  "created_date": "2024-01-01",
+  "initialized": true
+}
